@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Возраст чтения</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style-vozrast.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <a href="#hero" class="logo" aria-label="Возраст чтения — на главную">
+    <span class="logo__text">возраст</span>
+    <span class="logo__text">чтения</span>
+  </a>
+  <nav class="nav">
+    <a href="#usp" class="pill">Почему это важно</a>
+    <a href="#process" class="pill">4 шага до готовности</a>
+    <a href="#brand" class="pill">О бренде</a>
+    <a href="#contacts" class="pill">Контакты</a>
+    <a href="#order" class="pill">Давайте знакомиться</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero__content">
+    <h1 class="hero__title">возраст<br>чтения</h1>
+    <div class="hero__actions">
+      <a href="#order" class="btn btn--primary">Заказ</a>
+      <a href="#about" class="btn btn--ghost">Узнать о проекте</a>
+    </div>
+  </div>
+</section>
+
+<!-- 01 О ПРОЕКТЕ -->
+<section class="section section--bg2" id="about">
+  <div class="container">
+    <p class="eyebrow">01 — О проекте</p>
+    <h2 class="section__title">Книга, которую нельзя купить в магазине</h2>
+    <div class="two-col">
+      <div class="prose">
+        <p>«Возраст чтения» — это книжный дизайн-проект, в котором дети вместе с родителями переписывают от руки произведения, которые им читали в детстве. Знакомые с детства строки, детский почерк, взрослый дизайн — и на выходе получается единственный в мире экземпляр.</p>
+        <p>Мы собираем семейную память в переплёт: готовим макет, подбираем бумагу, шрифты и обложку, а главное — оставляем место для живого handwriting. Так книга становится не предметом, а историей.</p>
+      </div>
+      <aside class="quote-card">
+        <p class="quote-card__text">«Мы не печатаем книги. Мы делаем вещи, которые переживут нас — и останутся в семье вместе с почерком того, кто их писал».</p>
+        <p class="quote-card__author">— команда «Возраст чтения»</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- 02 ПОЧЕМУ ЭТО ВАЖНО — БЕГУЩАЯ ЛЕНТА -->
+<!-- 02 ПОЧЕМУ ЭТО ВАЖНО — КОЛЛАЖ-СЛАЙДЕР -->
+<section class="usp-wrap" id="usp">
+  <div class="usp-inner">
+    <div class="usp-head">
+      <p class="eyebrow">02 — Почему это важно</p>
+    </div>
+
+    <div class="usp-collage" data-collage aria-roledescription="карусель" aria-label="Преимущества проекта">
+      <div class="usp-stage" data-stage>
+        <!-- Слайды генерируются JS из этого шаблона -->
+        <template data-slide-template>
+          <article class="usp-card">
+            <span class="usp-card__num"></span>
+            <div class="usp-card__card-ar">
+              <h3 class="usp-card__title"></h3>
+              <p class="usp-card__text"></p>
+            </div>
+          </article>
+        </template>
+
+        <!-- Исходные данные карточек (JS читает отсюда) -->
+        <script type="application/json" data-slides-data>
+        [
+          {
+            "num": "01",
+            "title": "Единственный экземпляр",
+            "text": "Рукописный текст нельзя повторить. Ваша книга существует в одном экземпляре — и второго не будет."
+          },
+          {
+            "num": "02",
+            "title": "Дизайн под ваш текст",
+            "text": "Макет, бумага, обложка и шрифт подбираются под конкретную рукопись — а не наоборот."
+          },
+          {
+            "num": "03",
+            "title": "Семейная реликвия",
+            "text": "Это не подарок на один вечер. Это вещь, которую передают дальше — с подписью и датой."
+          },
+          {
+            "num": "04",
+            "title": "Успеть сохранить",
+            "text": "Почерк меняется. Мы помогаем зафиксировать тот возраст чтения, который больше не повторится."
+          }
+        ]
+        </script>
+      </div>
+    </div>
+
+    <!-- Точки-индикаторы -->
+    <div class="usp-dots" data-dots aria-label="Навигация по слайдам"></div>
+  </div>
+</section>
+<!-- 03 4 ШАГА ДО ГОТОВНОСТИ -->
+<section class="section section--bg2" id="process">
+  <div class="container">
+    <p class="eyebrow">03 — 4 шага до готовности</p>
+    <h2 class="section__title">Четыре шага до готовой книги</h2>
+    <ol class="steps">
+      <li class="step">
+        <span class="step__num">1</span>
+        <h3 class="step__title">Обсуждаем произведения</h3>
+        <p class="step__text">Говорим о том, что читали в детстве и что хочется сохранить в вашей книге.</p>
+      </li>
+      <li class="step">
+        <span class="step__num">2</span>
+        <h3 class="step__title">Бережно копируем рукописи</h3>
+        <p class="step__text">Переносим рукописный текст в макет, сохраняя все особенности почерка.</p>
+      </li>
+      <li class="step">
+        <span class="step__num">3</span>
+        <h3 class="step__title">Утверждаем иллюстрации и основные макеты</h3>
+        <p class="step__text">Подбираем бумагу, шрифт и обложку — и показываем вам на согласование.</p>
+      </li>
+      <li class="step">
+        <span class="step__num">4</span>
+        <h3 class="step__title">Печать и отправление</h3>
+        <p class="step__text">Печатаем, переплетаем вручную и отправляем книгу в вашу семью.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- 04 О БРЕНДЕ -->
+<section class="section section--bg3" id="brand">
+  <div class="container">
+    <p class="eyebrow">04 — О бренде</p>
+    <h2 class="section__title">Почему «Возраст чтения»</h2>
+    <div class="two-col">
+      <div class="prose">
+        <p>У каждого человека есть возраст, в котором ему читали вслух. Обычно это 5–10 лет — и именно тогда формируется отношение к книге на всю жизнь. Мы назвали проект в честь этого возраста.</p>
+        <p>Мы верим в бумагу, руку и медленное время. В то, что книга, написанная ребёнком, говорит больше, чем любая типографская новинка. Поэтому «Возраст чтения» — не издательство, а мастерская семейных книг.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><span class="fact__num">100%</span><span class="fact__label">ручная работа и уникальный экземпляр</span></div>
+        <div class="fact"><span class="fact__num">1</span><span class="fact__label">книга = 1 семья = 1 история</span></div>
+        <div class="fact"><span class="fact__num">∞</span><span class="fact__label">срок жизни семейной реликвии</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 ДАВАЙТЕ ЗНАКОМИТЬСЯ -->
+<section class="section--closing" id="order">
+  <div class="container">
+    <p class="eyebrow">06 — Заказ</p>
+    <h2 class="section__title">Давайте<br>знакомиться</h2>
+    <p class="section__lead">
+      Без анкет и форм. Расскажите в директе, что читали в детстве —
+      и мы предложим, как это может выглядеть в вашей семье.
+    </p>
+
+    <div class="cta-block">
+      <a class="btn--ig" href="https://instagram.com/vozrast.chteniya" target="_blank" rel="noopener">
+        <span>@vozrast.chteniya</span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <p class="cta-note">
+        Отвечаем в течение рабочего дня. Никаких звонков и автоворонок — только живой разговор.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <span>© <span id="year"></span> Возраст чтения</span>
+    <a href="#hero">Наверх ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
